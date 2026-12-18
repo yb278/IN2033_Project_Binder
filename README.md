@@ -9,11 +9,11 @@ Vice project manager: Yaseen
 
 System Analysts: Yaseen, Viktor, Sukhman
 
-Designers: Rizwan, Jag, Leo
+Designers: Rizwan, Jag
 
 Programmers: Yaseen
 
-Testers: Rizwan, Viktor, Leo
+Testers: Rizwan, Viktor
 
 Roles may change throughout the project and will be updated in the binder and diaries
 
