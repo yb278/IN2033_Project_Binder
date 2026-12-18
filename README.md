@@ -14,7 +14,6 @@ Programmers: Yaseen
 
 Testers: Rizwan, Viktor
 
-Roles may change throughout the project and will be updated in the binder and diaries
 
 ## Usage of Binder
 We will ideally push versioned pdfs to the directories in order to make a clear usage of version control,
