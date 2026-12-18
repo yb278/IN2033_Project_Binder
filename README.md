@@ -11,7 +11,7 @@ System Analysts: Yaseen, Viktor, Sukhman
 
 Designers: Rizwan, Jag, Leo
 
-Programmers: Zaina, Sukhman, Jag
+Programmers: Yaseen
 
 Testers: Rizwan, Viktor, Leo
 
