@@ -10,7 +10,7 @@ System Analysts: Yaseen, Viktor, Sukhman
 
 Designers: Rizwan, Jag
 
-Programmers: Yaseen
+Programmers: Yaseen (ALL CODE WRITTEN)
 
 Testers: Rizwan, Viktor
 
